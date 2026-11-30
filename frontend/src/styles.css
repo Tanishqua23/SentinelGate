@@ -1,0 +1,24 @@
+:root { --bg:#0b1020; --card:#141b34; --line:#26305a; --text:#e6e9f5; --muted:#8b93b8; --good:#34d399; --bad:#f87171; --accent:#6366f1; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 64px; }
+header { display:flex; align-items:center; gap:12px; margin-bottom:20px; }
+header h1 { flex:1; margin:0; font-size:22px; } header small { color:var(--muted); font-weight:400; font-size:14px; margin-left:8px; }
+h2 { margin:0 0 12px; font-size:17px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
+.stat { display:flex; flex-direction:column; margin:0; }
+.label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+.value { font-size:28px; font-weight:650; } .sub { color:var(--muted); font-size:12px; }
+.stat.good .value { color:var(--good); } .stat.bad .value { color:var(--bad); }
+.list { list-style:none; padding:0; margin:0; } .list li { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; border-top:1px solid var(--line); }
+.list li > div:first-child { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+code { background:#0b1020; padding:2px 6px; border-radius:6px; font-size:12px; }
+.pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#26305a; } .pill.bad { background:#4c1d1d; color:var(--bad); } .pill.good { background:#0f3a2e; color:var(--good); }
+.count { background:var(--accent); border-radius:999px; padding:0 8px; font-size:13px; margin-left:6px; }
+.muted { color:var(--muted); font-size:13px; } .error { color:var(--bad); }
+button { border:0; border-radius:8px; padding:8px 14px; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+button:disabled { opacity:.5; cursor:wait; } button.ghost { background:transparent; border:1px solid var(--line); color:var(--muted); }
+button.approve { background:#059669; } button.reject { background:#dc2626; } .actions { display:flex; gap:8px; }
+.login { max-width:340px; margin:15vh auto; display:flex; flex-direction:column; gap:12px; }
+input { padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--text); }
